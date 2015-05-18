@@ -6,7 +6,8 @@ For using a AndroidShakeDetector, call to helper class in your activity or fragm
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        ShakeDetectorHelper.getInstance().startShakeDetector(this, new ShakeDetectorHelper.ShakeDetectorListener() {
+        ShakeDetectorHelper.getInstance().startShakeDetector(this, 
+new ShakeDetectorHelper.ShakeDetectorListener() {
             public void shakeDetected() {
               // device is shaking!
             }
